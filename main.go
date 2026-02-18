@@ -102,7 +102,7 @@ func (b *boardstate) render() string {
 }
 
 func main() {
-	width, height := 50, 25
+	width, height := 50, 20
 	currentSt := randomState(width, height)
 	nextSt := deadState(width, height) // pre-allocate the second buffer
 
